@@ -1,0 +1,16 @@
+# API Keys for model providers
+# Get your OpenRouter key at: https://openrouter.ai/keys
+OPENROUTER_API_KEY=your_openrouter_api_key_here
+
+# Optional: Direct provider keys
+# Get Anthropic key at: https://console.anthropic.com/settings/keys
+ANTHROPIC_API_KEY=your_anthropic_api_key_here
+
+# Get Google AI key at: https://aistudio.google.com/app/apikey
+GOOGLE_API_KEY=your_google_api_key_here
+
+# Get OpenAI key at: https://platform.openai.com/api-keys
+OPENAI_API_KEY=your_openai_api_key_here
+
+# App configuration
+APP_PUBLIC_URL=http://localhost:5173

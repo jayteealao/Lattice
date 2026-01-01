@@ -1,0 +1,39 @@
+# Dependencies
+node_modules
+.pnp
+.pnp.js
+
+# Environment variables
+.dev.vars
+.env
+.env.local
+.env.production.local
+.env.development.local
+.env.test.local
+
+# Build outputs
+dist
+.wrangler
+.vercel
+.output
+
+# Testing
+coverage
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor directories and files
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# Cloudflare
+wrangler.toml.local
