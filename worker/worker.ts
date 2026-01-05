@@ -3,9 +3,9 @@ import { WorkerEntrypoint } from 'cloudflare:workers'
 import { AutoRouter, cors, error, IRequest } from 'itty-router'
 import { Environment } from './environment'
 import { stream } from './routes/stream'
-import { unfurlUrl } from './routes/unfurl'
+// import { unfurlUrl } from './routes/unfurl' // Handled by Node.js backend in hybrid mode
 import { searchWeb } from './routes/search'
-import { fetchReadable } from './routes/readable'
+// import { fetchReadable } from './routes/readable' // Handled by Node.js backend in hybrid mode
 
 const { preflight, corsify } = cors({ origin: '*' })
 
@@ -18,9 +18,9 @@ const router = AutoRouter<IRequest, [env: Environment, ctx: ExecutionContext]>({
 	},
 })
 	.post('/stream', stream)
-	.post('/unfurl', unfurlUrl)
+	// .post('/unfurl', unfurlUrl) // Proxied to Node.js backend in hybrid mode
 	.post('/search', searchWeb)
-	.post('/readable', fetchReadable)
+	// .post('/readable', fetchReadable) // Proxied to Node.js backend in hybrid mode
 
 export default class extends WorkerEntrypoint<Environment> {
 	override fetch(request: Request): Promise<Response> {
