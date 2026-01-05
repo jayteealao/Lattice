@@ -14,3 +14,16 @@ OPENAI_API_KEY=your_openai_api_key_here
 
 # App configuration
 APP_PUBLIC_URL=http://localhost:5173
+
+# Backend configuration
+# Hybrid Mode (default - recommended for development):
+# Run with: npm run dev
+# - Cloudflare Workers handles /stream (AI agent)
+# - Node.js backend handles /unfurl, /readable, /search
+# - All features work!
+# - Node.js backend runs on http://localhost:8787
+# - Frontend runs on http://localhost:5173
+#
+# Cloudflare-only mode (for production deployment):
+# Run with: npm run dev:cloudflare
+# Note: /unfurl and /readable won't work due to Node.js library incompatibility
